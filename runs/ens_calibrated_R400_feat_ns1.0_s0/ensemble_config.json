@@ -1,0 +1,15 @@
+{
+  "obs_dim": 327,
+  "n_actions": 5,
+  "k": 7,
+  "hidden": 256,
+  "prior_scale": 3.0,
+  "gamma": 0.99,
+  "lr": 0.0005,
+  "batch_size": 64,
+  "buffer_size": 200000,
+  "mask_prob": 0.5,
+  "target_update": 1000,
+  "grad_clip": 10.0,
+  "uncertainty_features": true
+}

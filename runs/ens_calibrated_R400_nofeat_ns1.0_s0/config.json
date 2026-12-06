@@ -1,0 +1,17 @@
+{
+  "perception": "calibrated",
+  "range": 400.0,
+  "noise_scale": 1.0,
+  "no_uncertainty_features": true,
+  "steps": 300000,
+  "seed": 0,
+  "n_envs": 8,
+  "k": 7,
+  "prior_scale": 3.0,
+  "learning_starts": 5000,
+  "eps_start": 0.5,
+  "eps_end": 0.02,
+  "exploration_fraction": 0.2,
+  "out": "runs",
+  "prefix": null
+}

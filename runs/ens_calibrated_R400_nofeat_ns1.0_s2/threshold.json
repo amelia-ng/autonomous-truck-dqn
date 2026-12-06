@@ -1,0 +1,13 @@
+{
+  "threshold": 0.10449600741267204,
+  "percentile": 95.0,
+  "n_steps": 12755,
+  "cv_median": 0.08967825770378113,
+  "cv_p99": 0.11336556509137151,
+  "validation_seeds": "50000..50039",
+  "scenarios": [
+    "cruise",
+    "dense",
+    "far_hazard"
+  ]
+}

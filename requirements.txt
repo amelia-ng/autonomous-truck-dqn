@@ -1,0 +1,10 @@
+highway-env>=1.10
+gymnasium>=1.0
+stable-baselines3>=2.3
+torch
+numpy
+scipy
+pandas
+matplotlib
+pytest
+tensorboard

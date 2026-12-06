@@ -1,0 +1,15 @@
+kind,model,modality,bin_lo_m,bin_hi_m,value,units,source
+detection_map,Far3D,camera,0,50,35.54,mAP %,TruckDrive Table 4 
+detection_map,Far3D,camera,50,150,11.07,mAP %,TruckDrive Table 4 
+detection_map,Far3D,camera,150,250,0.33,mAP %,TruckDrive Table 4 
+detection_map,BEVFusion,lidar+camera,0,50,32.32,mAP %,TruckDrive Table 4 
+detection_map,BEVFusion,lidar+camera,50,150,22.77,mAP %,TruckDrive Table 4 
+detection_map,BEVFusion,lidar+camera,150,250,22.69,mAP %,TruckDrive Table 4 
+depth_mae,BridgeDepth,stereo,0,50,2.53,m,TruckDrive Table 6b
+depth_mae,BridgeDepth,stereo,50,150,8.34,m,TruckDrive Table 6b
+depth_mae,BridgeDepth,stereo,150,250,20.21,m,TruckDrive Table 6b
+depth_mae,BridgeDepth,stereo,250,400,69.10,m,TruckDrive Table 6b
+depth_mae,MapAnything,multi-camera,0,50,5.05,m,TruckDrive Table 6a
+depth_mae,MapAnything,multi-camera,50,150,16.73,m,TruckDrive Table 6a
+depth_mae,MapAnything,multi-camera,150,250,39.19,m,TruckDrive Table 6a
+depth_mae,MapAnything,multi-camera,250,400,121.15,m,TruckDrive Table 6a
