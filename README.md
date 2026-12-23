@@ -1,5 +1,8 @@
 # Deep Reinforcement Learning for Long-Range Autonomous Highway Trucks
 
+- Report Paper: [DRL_Long-Range_Autonomous_Truck_Paper.pdf]("https://github.com/amelia-ng/autonomous-truck-dqn/blob/main/DRL_Long-Range_Autonomous_Truck_Paper.pdf")
+- Presentation Slide: [Presentation_Slides.pptx]("https://github.com/amelia-ng/autonomous-truck-dqn/blob/main/Presentation_Slides.pptx")
+
 Project Structure:
 
 ```
